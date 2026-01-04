@@ -1,0 +1,3 @@
+﻿tokens,parallel,throughput,tokens_per_second,avg_ttft,p50_ttft,p75_ttft,p80_ttft,p95_ttft
+4096,1,32.103,32.103,1.74,1.7241,1.728,1.8098,1.8647
+4096,5,18.595,3.719,2.657,1.752,1.8945,1.9135,8.2747

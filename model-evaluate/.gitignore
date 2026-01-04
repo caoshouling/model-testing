@@ -1,0 +1,70 @@
+# 临时文件
+temp/
+*.tmp
+*.bak
+
+# 数据库文件（太大，不提交）
+results/databases/active/*.db
+results/databases/archive/**/*.db
+*.db
+
+# 日志文件
+results/logs/*.log
+*.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 虚拟环境
+.venv/
+.venv1/
+venv/
+ENV/
+env/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 测试覆盖率
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# 打包文件
+*.egg-info/
+dist/
+build/
+
+# 大文件数据集（可选择性提交）
+datasets/generated/**/*.jsonl
+datasets/legacy/**/*.jsonl
+
+# 生成的图表（可选择性提交）
+results/charts/**/*.png
+results/charts/**/*.jpg
+results/charts/**/*.pdf
+
+# 生成的报告（可选择性提交）
+results/reports/**/*.md
+results/reports/**/*.html
+results/reports/**/*.pdf
+
+# 配置文件中的敏感信息
+config/*_secret.json
+config/*_private.json
+.env
+.env.local

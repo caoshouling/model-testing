@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "name": "Qwen3-14B-GPTQ-Int8",
+      "path": "results/evaluate-qwen3-14b_20251222_114656-Full/reports/benchmark_summary.csv"
+    },
+    {
+      "name": "Qwen3-14B-AWQ",
+      "path": "results/evaluate-qwen3-14b-awq_20251222_173017-Full/reports/benchmark_summary.csv"
+    },
+    {
+      "name": "Qwen3-30B-A3B-2507-AWQ",
+      "path": "results/evaluate-Qwen3-30B_2507_20251221_163510/reports/benchmark_summary.csv"
+    }
+  ],
+  "output_dir": "model_comparison/outputs"
+}
